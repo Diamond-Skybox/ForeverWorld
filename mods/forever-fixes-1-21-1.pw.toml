@@ -1,15 +1,15 @@
 name = "Forever Fixes"
-filename = "foreverfixes-1.24.5.jar"
+filename = "foreverfixes-1.24.6.jar"
 side = "both"
 
 [download]
-url = "https://github.com/Diamond-Skybox/Forever-Fixes-1.21.1/releases/download/v1.24.5/foreverfixes-1.24.5.jar"
+url = "https://github.com/Diamond-Skybox/Forever-Fixes-1.21.1/releases/download/v1.24.6/foreverfixes-1.24.6.jar"
 hash-format = "sha256"
-hash = "c8387c64dabf623ec05230bc19be662d95f9ca36d9697f04eb21d5342b5656b8"
+hash = "0a82d90c8ea069ba2d175b0dda34975967dd5d832468006cc03deac5cb1d01cb"
 
 [update]
 [update.github]
 branch = "main"
 regex = "^foreverfixes-[0-9.]+\\.jar$"
 slug = "Diamond-Skybox/Forever-Fixes-1.21.1"
-tag = "v1.24.5"
+tag = "v1.24.6"
