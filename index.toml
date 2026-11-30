@@ -10,7 +10,7 @@ hash = "ba382558cdd778cbab64d6e24b0892fc51364555410bded9e26f06ea70689537"
 
 [[files]]
 file = "config/bettersimpleclouds-client.toml"
-hash = "9bb532eca4be3b013d4bae056d96b624cdd71df5f8c1d1dd23cf5ed9f991c298"
+hash = "ce6cfdeeb10501bdb12a73c61e309f3e8e9b04c92413c1283543288e1bbb20a9"
 
 [[files]]
 file = "config/bettersimpleclouds-common.toml"
@@ -26,7 +26,7 @@ hash = "6b32845956a082d02155e572a42d8e4176796c71f14f02c3235298f7c6b2041c"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "00de1fe144115c88088e26f2e704096ca46511221081a8a7f5f5fcfd6f624097"
+hash = "8710f2333d4a2a1b5cb717e6dd6fdfaf06e85ad015475b3525ec2b0fac5b8215"
 preserve = true
 
 [[files]]
@@ -47,7 +47,7 @@ hash = "c979f6ab2efd821fbe43515aede05f730c3c01a106e259dcdd2374ba9c983f14"
 
 [[files]]
 file = "config/invtweaks-client.toml"
-hash = "6a15400a1a1d18f4eacdc2d33f8fec856a04c0f8b2a76a4e87b2bc147909c72d"
+hash = "bb65236532beb5fcefec249708e1a6726a079dff28928ab8e268e6b901026856"
 preserve = true
 
 [[files]]
@@ -3339,7 +3339,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "0e543224e6998076f1e76e3f3662a931668552249b485520bd04733e019455a7"
+hash = "4848b0655b1aa0ac4d4be798971066a31aad50c10140698d965b64f8df7bc699"
 metafile = true
 
 [[files]]
@@ -3589,7 +3589,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "cd3ff0abcec36dd1276e548c57347f85325aa219f8a6d34751e10161dc5ace4f"
+hash = "0e11686ff6673edee59ced6cf930ea2de2c8436ddcd96e220049415e853c884c"
 metafile = true
 
 [[files]]

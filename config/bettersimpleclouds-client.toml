@@ -182,7 +182,7 @@
 	#follows this distance. Without Distant Horizons this does nothing. Applies live.
 	# Default: 100
 	# Range: 25 ~ 400
-	dhCloudDistancePercent = 100
+	dhCloudDistancePercent = 150
 	#Grow the cloud field to reach the distance above when Simple Clouds' own level-of-detail preset
 	#does not span that far (its HIGH preset covers 10240 blocks at cloud scale 1; a DH distance of 1024
 	#chunks is 16384). Extra rings of the coarsest level of detail are added around the field until it
