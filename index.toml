@@ -831,6 +831,10 @@ file = "kubejs/server_scripts/kaleidoscope_cooking_pot.js"
 hash = "6a1fecca6fb3cc7df7146646c21bd517af29f6d64832c79ae7a3c72695ffb901"
 
 [[files]]
+file = "kubejs/server_scripts/starmetal_split.js"
+hash = "b3a1c2471ebb530e63da16e3992f1a4a60d7ffcd46457b1480587e22735e5e79"
+
+[[files]]
 file = "kubejs/server_scripts/unobtainable.js"
 hash = "35f63ec4021b0ffddcb26c78d7cacd77f97cab782fac504ce7229d33294c12bd"
 
@@ -1609,11 +1613,6 @@ hash = "447a2bc3d5e24153de7e824e7b3a645cba8a367af9ca13d846c6ad7e11a6b9cd"
 metafile = true
 
 [[files]]
-file = "mods/create-hostile-skies.pw.toml"
-hash = "f0241cf8214865f4bdbc0ea1be8e1ecbbd5917b3e3fbb1e1f51e53c25a1e0a6d"
-metafile = true
-
-[[files]]
 file = "mods/create-item-drawers.pw.toml"
 hash = "5840e746ebf9389c345c48fb33ab7789c9e306e9b4712d59ab3e5a61a9ad8862"
 metafile = true
@@ -2166,31 +2165,6 @@ metafile = true
 [[files]]
 file = "mods/fancy-toasts.pw.toml"
 hash = "357da30a4401282495ffe79e9045860cc07213f49e7bbc92c5b862777e5c7f86"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-betterend.pw.toml"
-hash = "7daf07cacb2081eba598d311b8dcd941b569dc2482bba27ba8abe08fb0b00343"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-betternether.pw.toml"
-hash = "b80e3e218c4a3ce9753bf9e1980da13ae3d0029d296c79f1d4169ef673330032"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-biomes-o-plenty.pw.toml"
-hash = "14c0af7fd30849b8d577d4a6ccdf70eaff59dc0c56947127f200962e3508acc9"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-oh-the-biomes-weve-gone.pw.toml"
-hash = "e23807e5d4094654489d533cf75852eb9f2c257b1ff9e193084c564125399051"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-twilight-forest.pw.toml"
-hash = "0824ed8d7792c677da0e5cc76cf088a7cd39b6c310880dfbb1619e0e912f5947"
 metafile = true
 
 [[files]]

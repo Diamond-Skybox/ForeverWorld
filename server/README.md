@@ -13,6 +13,12 @@ reference instance carries both, like the server.
 - `kubejs/data/ars_nouveau`: drygmys can't farm modded bosses
 - `kubejs/server_scripts/immersive_aircraft.js`: replacement Immersive Aircraft recipes
 - `kubejs/server_scripts/uncraftable.js`: disenchantment table, CEI printer and Printing Press uncraftable
+- `kubejs/server_scripts/steel.js`: Hazenn's Stuff crude metal → steel only in a blast furnace
+- `kubejs/server_scripts/cutting_board.js`: cutting board is food-only (no dyes, salvaging, modded-wood stripping; wild crops
+  without dye)
+- `kubejs/server_scripts/quantum_armor.js`: Advanced AE Quantum armor needs Pneumatic armor instead of netherite
+- `kubejs/data/embers/metal-seed-blacklist.json`: no Embers crystal seeds for Stargate Journey, Aquaculture, Botania, deorum,
+  palladium, klaxium, nethersteel or titanium alloy metals
 
 The server's world datapacks (`world/datapacks/heimdall_*`) are server-only too; of those, only the loot fix ships in the pack
 (`kubejs/data/nova_structures`, a copy of `heimdall_lootfix`).
