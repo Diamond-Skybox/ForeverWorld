@@ -828,7 +828,7 @@ hash = "b46d9c4b1f860fb506d5bebf554c66b32d7eacddd0c1aab762f947f39748170b"
 
 [[files]]
 file = "kubejs/server_scripts/cc_bridge_recipes.js"
-hash = "3c2db2e277ea1d6c40a451841c3cb99e83ad6e3397ca481c43f8435c54ec593f"
+hash = "f2344ae385c8da385d0d4f69cc38b4d6d9c4fc7064536dfb5a3c8dc8692d8d7a"
 
 [[files]]
 file = "kubejs/server_scripts/industrial_iron.js"
@@ -848,7 +848,7 @@ hash = "35f63ec4021b0ffddcb26c78d7cacd77f97cab782fac504ce7229d33294c12bd"
 
 [[files]]
 file = "kubejs/startup_scripts/hidden_mods.js"
-hash = "f8f8219e96f538e1d0bf10843d1a5ea4552f26c86769c99e87087bb3f5c50d46"
+hash = "d4bc5201f9f1333e69b81ee3c0e0b838270f63d7e3745e137005c7db297a6612"
 
 [[files]]
 file = "mods/accents.pw.toml"

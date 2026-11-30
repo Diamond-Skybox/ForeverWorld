@@ -7,7 +7,7 @@ const CC_ONLY_ITEMS = [
 	'advancedperipherals:overpowered_weak_automata_core', 'advancedperipherals:overpowered_end_automata_core',
 	'advancedperipherals:overpowered_husbandry_automata_core', 'advancedperipherals:chunk_controller',
 	'advancedperipherals:smart_glasses', 'advancedperipherals:smart_glasses_netherite', 'advancedperipherals:smart_glasses_interface',
-	'advancedperipherals:glasses_interface', 'advancedperipherals:ar_controller', 'advancedperipherals:hotkey_module',
+	'advancedperipherals:hotkey_module',
 	'advancedperipherals:nightvision_module', 'advancedperipherals:overlay_module', 'advancedperipherals:keyboard',
 	'advancedperipherals:smart_chestplate'
 ]
