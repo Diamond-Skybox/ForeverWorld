@@ -1,0 +1,12 @@
+name = "Fancy World Animations [FWA]"
+filename = "fwa-1.21.1-neoforge-1.3.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cce4dcc01733228ca300aa0a4243caee8e1ee15a"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9777751
+project-id = 1452982

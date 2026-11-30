@@ -5,6 +5,14 @@ file = "PackHelper.jar"
 hash = "a27e865d8fc45e41f1ca5751c87a8b651402f1c472fbbd78854e3b343b880047"
 
 [[files]]
+file = "config/almostunified/placeholders.json"
+hash = "d8b893fa2ef77244785a2acca6b8069f245d6cc0604b39499f8f04a3973caec0"
+
+[[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "56ba1c0f603b37f01df59254e050270694f0b011d656f28e5d40b8688feedbae"
+
+[[files]]
 file = "config/alpinewhispers-common.toml"
 hash = "ba382558cdd778cbab64d6e24b0892fc51364555410bded9e26f06ea70689537"
 
@@ -895,6 +903,16 @@ metafile = true
 [[files]]
 file = "mods/almanac.pw.toml"
 hash = "c421b93edffa990f17af938ad9e28765dd616e9e903e1adef39ad9fa92dc0b71"
+metafile = true
+
+[[files]]
+file = "mods/almost-unified-ie.pw.toml"
+hash = "725b0e75bf71e18aa18297c1b1bf94472b2eb3c69b7e1460c51111b001259c70"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "f00dde39358a6dc6ed4afa62b283066c8bd111d2741a3cb8c3c51f6642bf11a2"
 metafile = true
 
 [[files]]
@@ -2285,6 +2303,11 @@ metafile = true
 [[files]]
 file = "mods/fusion-connected-textures.pw.toml"
 hash = "21431537ec06dce17470fc2352ac27f835a132f82c37293fc540e4a07a95004b"
+metafile = true
+
+[[files]]
+file = "mods/fwa.pw.toml"
+hash = "cb5be90e46ddbf3da462c6a6a02b19c7ad65462f487036953004f92327e56b32"
 metafile = true
 
 [[files]]
