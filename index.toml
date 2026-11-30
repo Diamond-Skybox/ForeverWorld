@@ -30,7 +30,7 @@ hash = "e9b8cfe1f9f353682b5a5d952724c6841c8e11ef978dbe16151c92f99371fba5"
 
 [[files]]
 file = "config/bloomingnature-common.toml"
-hash = "6b32845956a082d02155e572a42d8e4176796c71f14f02c3235298f7c6b2041c"
+hash = "09b7053b28af726e17a9f3cfd70f4857b8a2952c16f2b16de4e623cbd40ca1dc"
 
 [[files]]
 file = "config/c2me.toml"
@@ -4027,7 +4027,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
-hash = "75d1d2488a0c332a9a58af7e57f980a1b006c02b3a1c580fbd50443088e4eab0"
+hash = "5c17de8161b06a10dbd8e59645e7d7edfc583054009b5a787086d5f4fb1a77f1"
 metafile = true
 
 [[files]]
@@ -4037,5 +4037,5 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
-hash = "973eccc629315043bea9a630d012180314f68af28716ff56108c931b6a6bbd53"
+hash = "1791a884ac1b48b6457c9570d2b8789509d7760b0800f519a71f2f50c0f3eb94"
 metafile = true
