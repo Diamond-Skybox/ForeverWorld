@@ -3362,7 +3362,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "cfaf1c742a26062c69ca4224261d2aed0ef17f5eaa614be265977272265b3384"
+hash = "0e543224e6998076f1e76e3f3662a931668552249b485520bd04733e019455a7"
 metafile = true
 
 [[files]]
@@ -3612,7 +3612,7 @@ metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "ba4ab3381000de3bdeb871d2007ed831938a33ca400e4d68a21d051312c56948"
+hash = "cd3ff0abcec36dd1276e548c57347f85325aa219f8a6d34751e10161dc5ace4f"
 metafile = true
 
 [[files]]
