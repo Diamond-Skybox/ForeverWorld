@@ -1721,6 +1721,11 @@ hash = "64f0dd77d442ec2e82b9e1315b17832401b5effff9ef6e21693978917f3117b0"
 metafile = true
 
 [[files]]
+file = "mods/create-step-up.pw.toml"
+hash = "5c85a1e485c2db7059adbb7baaa723549f52a414f93d5cb80b68ef2d003ca238"
+metafile = true
+
+[[files]]
 file = "mods/create-stock-bridge.pw.toml"
 hash = "90c4b9f20c63bbb0b0a7493882194e935581f2ea8be0e334513084c2e3db2d31"
 metafile = true
@@ -1927,7 +1932,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "067aa3247b2955203621f98c87c0c85d12d4bf8889c7f4c3c32d73500dd54f03"
+hash = "a6c9bb6c3399ea5858a7ed0a94f06996a849824152788593cdc1f1db941881cc"
 metafile = true
 
 [[files]]

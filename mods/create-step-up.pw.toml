@@ -1,0 +1,13 @@
+name = "Create: Step Up"
+filename = "Create_Step_Up-1.21.1-0.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "afcfe6a2012cd16a6a5afbb7bdc3aeea2c734d06"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9954735
+project-id = 1787736
