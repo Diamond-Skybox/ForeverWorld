@@ -2257,7 +2257,7 @@ metafile = true
 
 [[files]]
 file = "mods/forever-fixes-1-21-1.pw.toml"
-hash = "38da907970f997ea26b5bdf90baf73fbb8efd668737137e32735d1f343d1c912"
+hash = "cb57e8a75abc298fce27fc3376c593a76e7f641871b1580a1dd43e195ba94204"
 metafile = true
 
 [[files]]
