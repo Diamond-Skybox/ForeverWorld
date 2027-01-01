@@ -1932,7 +1932,7 @@ metafile = true
 
 [[files]]
 file = "mods/distant-horizons.pw.toml"
-hash = "a6c9bb6c3399ea5858a7ed0a94f06996a849824152788593cdc1f1db941881cc"
+hash = "52cef69d36e39df1554cc7f06643bfc7989c104519e5031eed2c3c688d39de79"
 metafile = true
 
 [[files]]
